@@ -28,6 +28,7 @@ Browser extensions that use artificial intelligence to help you write, research,
 - [Bardeen](https://chromewebstore.google.com/detail/bardeen-automate-browser/ihhkmalpkhkoedlmcnilbbhhbhnicjga) - Rule-based browser automation that connects 200+ web apps using pre-built templates for scraping, data transfer, and outreach.
 - [HARPA AI](https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp) - AI-assisted automation that runs pre-defined commands for web monitoring, page summarization, and content extraction using ChatGPT, Claude, and Gemini.
 - [Magical](https://chromewebstore.google.com/detail/magical-ai-agent-for-auto/iibninhmiggehlcdolcilmhacighjamp) - Rule-based text expander and autofill tool that automates repetitive typing, form filling, and data entry across web apps using templates.
+- [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) - AI browser assistant that autofills multi-step job applications across Workday, Greenhouse, Lever, Ashby, iCIMS, and company career portals in 1 click.
 
 ## Writing and Editing
 
