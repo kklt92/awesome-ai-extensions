@@ -77,6 +77,7 @@ Browser extensions that use artificial intelligence to help you write, research,
 - [DeepL](https://chromewebstore.google.com/detail/deepl-translate-and-write/cofdbpoegempjloogbagkncekinflcnj) - AI-powered translation and writing assistant supporting 30+ languages with industry-leading accuracy.
 - [Google Translate](https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb) - Instantly translate selected text or entire pages as you browse the web in 100+ languages.
 - [Immersive Translate](https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh) - Bilingual translator for websites, PDFs, YouTube subtitles, ebooks, and manga using 20+ AI translation engines.
+- [Juxta](https://chromewebstore.google.com/detail/anolamdhnhmfkkhoioapcgkliphnbdkh) - MIT open-source bilingual translator for web pages, arXiv HTML papers & AI figure reading, local/online PDFs, and YouTube/Netflix dual subtitles. Free built-in engines + BYOK/Ollama, zero account.
 
 ## Email and Communication
 
