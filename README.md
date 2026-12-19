@@ -20,6 +20,7 @@ Browser extensions that use artificial intelligence to help you write, research,
 ## Browser Agents
 
 - [Claude](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) - Anthropic's AI assistant as a browser agent that navigates websites, fills forms, extracts data, and runs multi-step workflows.
+- [LookPose AI](https://lookposeai.com/) - Privacy-first MV3 side-panel virtual try-on extension for Amazon, Temu, and Pinterest paired with a visual AI fashion pose lookbook studio (445+ poses, 240+ outfits across 5 body shapes, no `<all_urls>` tracking).
 - [dassi](https://chromewebstore.google.com/detail/dassi-ai-browser-agent/bjcngahpcjeililljmfegmlanlpgibdi) - AI browser agent that reads pages, fills forms, navigates sites, and completes multi-step workflows using Claude, GPT, or Gemini.
 - [Nanobrowser](https://github.com/nanobrowser/nanobrowser) - Open-source Chrome extension for AI-powered web automation using your own LLM API keys with a multi-agent system.
 
